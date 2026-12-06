@@ -1,12 +1,12 @@
 # Medicine Reminder App
 
-A mobile medicine reminder application built with Python and Kivy to help users track medication schedules, receive timely reminders, and manage daily routines[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span).
+A mobile medicine reminder application built with Python and Kivy to help users track medication schedules, receive timely reminders, and manage daily routines.
 
 ## Project Structure
 
-- `main.py` — Main Kivy application interface and reminder logic[span_5](start_span)[span_5](end_span).
-- `service/` — Background service and reminder handling modules[span_6](start_span)[span_6](end_span).
-- `medicines.db` — Local database storing medicine schedules and records[span_7](start_span)[span_7](end_span).
+- `main.py` — Main Kivy application interface and reminder logic.
+- `service/` — Background service and reminder handling modules.
+- `medicines.db` — Local database storing medicine schedules and records.
 
 ## Installation & Setup
 
@@ -26,6 +26,6 @@ A mobile medicine reminder application built with Python and Kivy to help users 
 
 ## Installing the Android APK
 
-1. Go to the **Releases** section on the GitHub repository page[span_8](start_span)[span_8](end_span).
+1. Go to the **Releases** section on the GitHub repository page.
 2. Download the latest `.apk` file.
 3. Transfer it to your Android device (if needed) and open it to install (enable **Install unknown apps** if prompted by Android).
